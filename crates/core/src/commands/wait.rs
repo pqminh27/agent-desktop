@@ -333,5 +333,9 @@ mod deadline_tests;
 mod window_retry_tests;
 
 #[cfg(test)]
+#[path = "wait_option_tests.rs"]
+mod option_tests;
+
+#[cfg(test)]
 #[path = "wait_window_scope_tests.rs"]
 mod window_scope_tests;
